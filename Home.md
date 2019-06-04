@@ -10,7 +10,7 @@ Até o presente momento, é possível visualizar na cena dois animais pré-hist�
 
 * **Posicionamento da câmera:** é possível mudar clicando com o botão esquerdo do mouse e rotacionando a cena para a posição desejada.
 * **Câmeras distintas:** as teclas '1', '2', '3' mudam a câmera.
-* **Movimentação do dinossauro:** teclas 'W' (cima), 'S' (baixo), 'A' (direita), 'D' (esquerda), 'SPACE' (frente), 'BACKSPACE' (atrás).
+* **Movimentação do dinossauro:** teclas 'W' (cima), 'S' (baixo), 'A' (esquerda), 'D' (direita), 'SPACE' (frente), 'BACKSPACE' (atrás).
 
 ## Código
 
