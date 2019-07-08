@@ -1,4 +1,4 @@
-# Phong, Iluminação e Curva
+# Mais objetos, Interação e Texturas
 
 ### Requisitos:
 - Dois objetos carregados de arquivos;
